@@ -20,3 +20,6 @@ Thumbs.db
 
 # STM32CubeMX
 .mxproject
+
+# Claude Code
+.claude/
